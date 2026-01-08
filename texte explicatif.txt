@@ -1,0 +1,6 @@
+J'ai décidé de faire un clicker se basant dans un univers étrange et assez glauque. Le joueur se trouve dans une forêt avec en plus une icône monstre appelée Tio. Le But est d'augmenter la valeur Force en mangeant des Tio. 
+J'ai reprit certains systèmes que l'on a vu en cours et j'ai rajouté une mécanique qui bloque le gain de force en mengeant des Tio à partir d'un certain niveau de Force. Le but est de mettre en valeur d'autres systèmes de jeu.
+Je n'ai pas encore dévellopé tout ses sytèmes comme celui du bouton Hunt par exemple. 
+
+Globalement je sens des progrès en code de mon côté mais j'ai tout de même des difficultés à comprendre certains concept. J'avoue que les Coroutines et autre système pour gérer la temporalité m'échappent quelques peu.
+Ensuite, j'ai du mal à improviser ou à me détacher des méthodes que l'on voit en cours.   
